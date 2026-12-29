@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-29",
+  "site": {
+    "id": "dayhouse", "name": "오늘살림 픽", "wordmark": "DAYHOUSE PICKS",
+    "handles": ["@day._.house", "@dayhouse_official"],
+    "tagline": "삶의 질을 올려줄 살림 꿀템",
+    "color": "#3F6B4A", "soft": "#EAF1EC",
+    "url": "https://wjsgptjdcldproject.github.io/dayhouse-picks/"
+  },
+  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "platforms": {
+    "coupang": {"code": null, "label": "쿠팡", "cta": "쿠팡에서 보기 →"},
+    "naver": {"code": "N", "label": "네이버", "cta": "네이버에서 보기 →"},
+    "kakao": {"code": "G", "label": "카카오선물", "cta": "카카오선물에서 보기 →"},
+    "toss": {"code": "T", "label": "토스", "cta": "토스에서 보기 →"}
+  },
+  "products": [
+    {
+      "id": "01", "number": "01",
+      "name": "실리콘 접이식 설거지통",
+      "point": "싱크대 위 좁은 공간에 쏙, 안 쓸 때는 납작하게 접혀요",
+      "desc": "설거지를 마친 뒤 납작하게 접어 서랍이나 싱크대 옆 틈에 세워 둘 수 있는 실리콘 설거지통이에요. 물을 담아 두고 설거지한 그릇을 잠시 헹궈 두기에 좋고, 다 쓰면 접어서 부피를 줄일 수 있어요.",
+      "category": "싱크·정리", "price": "1만~2만원대", "priceChecked": "2026-12-29",
+      "image": "assets/img/product-01.svg",
+      "added": "2026-12-27", "top": 1, "sample": true,
+      "links": [{"platform": "coupang", "url": "#"}, {"platform": "naver", "url": "#"}]
+    },
+    {
+      "id": "02", "number": "02",
+      "name": "3중 구조 극세사 세차 타월",
+      "point": "물기를 한 번에 흡수하고 차 표면에 줄무늬가 남지 않아요",
+      "desc": "물기를 빠르게 흡수하는 극세사 타월이에요. 세차 후 물기를 닦아 낼 때 자국이나 줄무늬가 덜 남고, 유리·실내 도어에도 함께 쓸 수 있어요.",
+      "category": "생활", "price": "1만원대", "priceChecked": "2026-12-29",
+      "image": "assets/img/product-02.svg",
+      "added": "2026-12-28", "top": 2, "sample": true,
+      "links": [{"platform": "coupang", "url": "#"}]
+    },
+    {
+      "id": "03", "number": "03",
+      "name": "투명문 4단 슬림 수납장",
+      "point": "안이 훤히 보이고 문을 닫으면 먼지 걱정이 없어요",
+      "desc": "얇은 폭으로 틈새 공간에 들어가는 4단 수납장이에요. 투명한 문이라 안에 무엇이 들었는지 바로 보이고, 문이 닫혀 먼지가 쌓이지 않아요.",
+      "category": "정리·수납", "price": "2만~3만원대", "priceChecked": "2026-12-29",
+      "image": "assets/img/product-03.svg",
+      "added": "2026-12-29", "top": 3, "sample": true,
+      "links": [{"platform": "coupang", "url": "#"}]
+    }
+  ]
+}
