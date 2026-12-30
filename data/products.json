@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "site": {
     "id": "dayhouse", "name": "오늘살림 픽", "wordmark": "DAYHOUSE PICKS",
     "handles": ["@day._.house", "@dayhouse_official"],
@@ -7,12 +7,13 @@
     "color": "#3F6B4A", "soft": "#EAF1EC",
     "url": "https://dayhouse-official.pages.dev/"
   },
-  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 네이버 등 다른 제휴 링크도 수수료를 제공받을 수 있습니다.",
+  "disclosure": "이 페이지의 링크는 쿠팡 파트너스·네이버 쇼핑 커넥트·테무 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "platforms": {
     "coupang": {"code": null, "label": "쿠팡", "cta": "쿠팡에서 보기 →"},
     "naver": {"code": "N", "label": "네이버", "cta": "네이버에서 보기 →"},
     "kakao": {"code": "G", "label": "카카오선물", "cta": "카카오선물에서 보기 →"},
-    "toss": {"code": "T", "label": "토스", "cta": "토스에서 보기 →"}
+    "toss": {"code": "T", "label": "토스", "cta": "토스에서 보기 →"},
+    "temu": {"code": "M", "label": "테무", "cta": "테무에서 보기 →"}
   },
   "products": [
     {
@@ -44,6 +45,17 @@
       "image": "assets/img/product-03.svg",
       "added": "2026-12-29", "top": 3, "sample": true,
       "links": [{"platform": "coupang", "url": "#"}]
+    },
+    {
+      "id": "04", "number": "04",
+      "name": "AJAZZ AKP153E 15키 LCD 스트림 컨트롤러 (USB-C 유선)",
+      "point": "15개 키가 전부 컬러 LCD — 손끝에서 한 번에 실행해요",
+      "desc": "15개 키마다 컬러 LCD 아이콘을 띄울 수 있는 USB-C 유선 데스크 컨트롤러예요. 매크로·프로그램 실행·OBS 제어 같은 단축키를 키 하나에 걸 수 있고, 40° 분리형 스탠드가 있어 책상에서 각도가 맞아요.",
+      "category": "테크", "price": "쿠폰 적용 51,695원 · 일반가 74,195원", "priceChecked": "2026-12-30",
+      "image": "assets/img/product-04.webp",
+      "added": "2026-12-31", "sample": false,
+      "caution": "이런 분은 패스: 키 아이콘·매크로는 직접 설정해야 해요 · 유선(USB-C) 전용 · 51,695원은 테무 앱 신규 사용자 쿠폰(45,000원 이상 구매 시 22,500원 할인) 적용가예요",
+      "links": [{"platform": "temu", "url": "https://temu.to/k/gmy4djl5rc8"}]
     }
   ]
 }
