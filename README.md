@@ -2,7 +2,7 @@
 
 오늘살림(@day._.house · @dayhouse_official) 채널 **전용** 상품 링크 사이트입니다. 다른 채널의 상품은 넣지 않습니다.
 
-- 라이브: https://wjsgptjdcldproject.github.io/dayhouse-picks/
+- 라이브: https://dayhouse-official.pages.dev/
 - 정적 파일만 사용합니다(프레임워크·빌드 없음).
 
 ## 구조
@@ -20,7 +20,7 @@ robots.txt, .nojekyll
 
 1. 상품 이미지를 `assets/img/` 에 넣습니다(외부 이미지 주소는 표시되지 않습니다).
 2. `data/products.json` 의 `products` 에 객체를 추가합니다.
-3. commit·push 하면 1~2분 뒤 자동 반영됩니다.
+3. `npx wrangler pages deploy . --project-name=dayhouse-official --branch=main` 로 배포하면 바로 반영됩니다.
 
 ```json
 {
